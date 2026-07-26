@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useRef } from "react";
 import { motion } from "motion/react";
 import { fadeUp } from "@/lib/motion";
 import Badge from "@/components/ui/Badge";
@@ -37,33 +37,39 @@ function Check() {
 export default function ContactForm() {
   const [status, setStatus] = useState<Status>("idle");
   const [errMsg, setErrMsg] = useState("");
+  const formRef = useRef<HTMLFormElement>(null);
   const f = data.fields as Record<string, Field>;
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     setStatus("sending");
     setErrMsg("");
-    const fd = new FormData(e.currentTarget);
+
+    const form = e.currentTarget;
+    const fd = new FormData(form);
     const payload = {
       firstName: fd.get("firstName"),
       lastName: fd.get("lastName"),
       email: fd.get("email"),
       template: fd.get("template"),
       message: fd.get("message"),
-      website: fd.get("website"), // honeypot
+      website: fd.get("website"),
     };
+
     try {
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(payload),
       });
+
       if (!res.ok) {
         const j = await res.json().catch(() => ({}));
         throw new Error(j.error || `Request failed (${res.status})`);
       }
+
       setStatus("sent");
-      e.currentTarget.reset();
+      form.reset(); // Reset form setelah sukses
     } catch (err) {
       setStatus("error");
       setErrMsg(
@@ -91,6 +97,7 @@ export default function ContactForm() {
         </motion.div>
 
         <motion.form
+          ref={formRef}
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-80px" }}
@@ -194,7 +201,6 @@ export default function ContactForm() {
             />
           </div>
 
-          {/* honeypot — tersembunyi dari manusia, bot ngisi ini */}
           <input
             name="website"
             type="text"
