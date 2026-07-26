@@ -1,0 +1,10 @@
+{
+  "badge": "Which template is for me?",
+  "titleLines": ["Premium templates", "built to drive results."],
+  "cta": "View all",
+  "items": [
+    { "name": "Selene", "category": "AI SaaS", "price": "$129 USD", "variant": "insight", "isNew": true },
+    { "name": "Zenna", "category": "Yoga Studio", "price": "$129 USD", "variant": "yoga", "isNew": false },
+    { "name": "Traction", "category": "SMMA", "price": "$129 USD", "variant": "smma", "isNew": false }
+  ]
+}

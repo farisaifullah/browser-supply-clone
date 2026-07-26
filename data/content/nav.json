@@ -1,0 +1,8 @@
+{
+  "links": [
+    { "label": "Templates", "route": "/templates" },
+    { "label": "Live examples", "route": "/live-examples" },
+    { "label": "Support", "route": "/support" },
+    { "label": "Blog", "route": "/blog" }
+  ]
+}

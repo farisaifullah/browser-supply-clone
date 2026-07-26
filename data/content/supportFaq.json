@@ -1,0 +1,34 @@
+{
+  "badge": "Support",
+  "titleLines": ["Here to help", "when you need it."],
+  "items": [
+    {
+      "q": "What do I need to get started?",
+      "a": "Just a free Framer account and the template file we send right after purchase. There is no code to touch — open the duplicate link, and you are inside an editable project within seconds."
+    },
+    {
+      "q": "What’s included with my purchase?",
+      "a": "Instant access to the Framer template, lifetime template updates, 3 months of Framer Pro, step-by-step video tutorials, and the right to use it on unlimited sites. The bundle adds every current and future template plus priority support."
+    },
+    {
+      "q": "Is this beginner-friendly?",
+      "a": "Yes. Everything is built with auto-layout and clearly named layers, so if you can edit a document you can edit this. The video tutorials walk through every section, from swapping copy to publishing on your own domain."
+    },
+    {
+      "q": "How do I start using the template?",
+      "a": "After checkout you receive a duplicate link by email. Click it once to copy the template into your Framer workspace, then replace the text, colors, and images with your own. Most people are live the same afternoon."
+    },
+    {
+      "q": "Do I get updates or support after purchase?",
+      "a": "Always. Every purchase includes lifetime template updates and email support, so improvements we ship later land in your project automatically. Bundle owners jump to the front of the queue with priority support."
+    },
+    {
+      "q": "Can I use the same template for multiple websites?",
+      "a": "Yes. A single license covers unlimited personal and client projects — build as many sites as you need from the same template without buying it twice."
+    },
+    {
+      "q": "Do you offer refunds?",
+      "a": "Because templates are digital files delivered instantly, they are non-refundable once downloaded. That said, if what you received is not what you expected, message us within 48 hours and we will make it right."
+    }
+  ]
+}

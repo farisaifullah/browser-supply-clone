@@ -1,0 +1,30 @@
+{
+  "badge": "How does it work?",
+  "titleLines": ["Go live within 1 hour, not", "months, weeks or even days."],
+  "steps": [
+    {
+      "step": "Step 1",
+      "title": "Pick a template.",
+      "desc": "Browse the collection of expert-crafted templates and select one best for you.",
+      "imagePosition": "top",
+      "badgeOn": "image",
+      "visual": "collage"
+    },
+    {
+      "step": "Step 2",
+      "title": "Make it yours.",
+      "desc": "Change text, customize colors, and swap images with ease.",
+      "imagePosition": "top",
+      "badgeOn": "text",
+      "visual": "editor"
+    },
+    {
+      "step": "Step 3",
+      "title": "Go live instantly.",
+      "desc": "Launch your site in seconds with just one click, all in one platform.",
+      "imagePosition": "bottom",
+      "badgeOn": "text",
+      "visual": "publish"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "badge": "Live examples",
+  "titleLines": ["Real websites built", "from a template."],
+  "items": [
+    { "person": "Paul Lucyk", "template": "Meraas" },
+    { "person": "Spencer Le Von", "template": "Monetize" },
+    { "person": "Julius Zeise", "template": "Editr" },
+    { "person": "Cam Rickerby", "template": "Reformr" },
+    { "person": "Giselle Dina", "template": "EverAfterLens" },
+    { "person": "Yovann Pigenet", "template": "Influence" },
+    { "person": "Mark Hurren", "template": "Talentify" },
+    { "person": "Sangho Eum", "template": "Funnelz" },
+    { "person": "Matt Ward", "template": "Reformr" },
+    { "person": "Mike J Hall", "template": "Pro Shot" },
+    { "person": "Aaron Burnham", "template": "Funnelz" },
+    { "person": "Diarmid", "template": "Partnr" },
+    { "person": "Udit Kulshreshtha", "template": "Advertise" },
+    { "person": "Dj Grimes", "template": "Subscription" },
+    { "person": "Millic Ecom", "template": "Funnelz" },
+    { "person": "Luca Sordetti", "template": "Influence" },
+    { "person": "Joel Hauer", "template": "Logofolio" },
+    { "person": "Alexx and Ev", "template": "Reformr" },
+    { "person": "Auru Films", "template": "EverAfterLens" },
+    { "person": "Nostalgink", "template": "Logofolio" },
+    { "person": "Kosta Arvanitakis", "template": "Influence" }
+  ]
+}

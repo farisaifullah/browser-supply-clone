@@ -1,0 +1,56 @@
+{
+  "badge": "I want to talk to someone",
+  "titleLines": ["Still unsure?", "Send me a message."],
+  "fields": {
+    "firstName": {
+      "label": "First Name",
+      "placeholder": "Bruce",
+      "required": true
+    },
+    "lastName": {
+      "label": "Last Name",
+      "placeholder": "Wayne",
+      "required": true
+    },
+    "email": {
+      "label": "Email",
+      "placeholder": "bruce@waynesenterprise.com",
+      "required": true
+    },
+    "template": {
+      "label": "Which template are you using?",
+      "placeholder": "Select…",
+      "required": true
+    },
+    "message": {
+      "label": "Provide a detailed explanation of your problem/question",
+      "placeholder": "Gotham needs me...",
+      "required": true
+    }
+  },
+  "templateOptions": [
+    "Advertise",
+    "Agentik",
+    "Caleb.design",
+    "Cora",
+    "DesignZap",
+    "Digitalize",
+    "Editr",
+    "EverAfterLens",
+    "FinancialGPT",
+    "Funnelz",
+    "Influence",
+    "LogoFolio",
+    "Meraas",
+    "Monetize",
+    "Partnr",
+    "Pro Shot",
+    "Reformr",
+    "Subscription",
+    "Talentify",
+    "Traction",
+    "Zenna",
+    "Not using a template yet"
+  ],
+  "submit": "Submit"
+}

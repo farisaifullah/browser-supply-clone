@@ -1,0 +1,13 @@
+{
+  "badge": "60-second quiz",
+  "titleLines": ["Not sure which", "template is for you?"],
+  "body": "Answer a few short questions and get matched with a website template perfect for your business, with 30% off.",
+  "cta": "Take the quiz",
+  "modal": {
+    "badge": "60-second quiz",
+    "title": "Get 30% off the perfect template for your business",
+    "body": "Answer a few short questions and get matched with a website template perfect for your business, with 30% off.",
+    "cta": "Take the quiz",
+    "delayMs": 1000
+  }
+}

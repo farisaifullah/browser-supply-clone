@@ -1,0 +1,171 @@
+{
+  "badge": "Framer Templates",
+  "titleLines": ["Browse premium", "website templates."],
+  "items": [
+    {
+      "name": "Selene",
+      "category": "AI SaaS",
+      "price": "129",
+      "badge": "New",
+      "frame": "#dfe6f2",
+      "mock": { "tone": "light", "accent": "#b45309", "kind": "hero" }
+    },
+    {
+      "name": "Zenna",
+      "category": "Yoga Studio",
+      "price": "129",
+      "frame": "#d9cbb6",
+      "mock": { "tone": "dark", "accent": "#d8a657", "kind": "split" }
+    },
+    {
+      "name": "Traction",
+      "category": "SMMA",
+      "price": "129",
+      "frame": "#0d0d0f",
+      "mock": { "tone": "dark", "accent": "#f97316", "kind": "hero" }
+    },
+    {
+      "name": "Cora",
+      "category": "AI Consulting",
+      "price": "129",
+      "frame": "#0d0d0f",
+      "mock": { "tone": "dark", "accent": "#b91c1c", "kind": "hero" }
+    },
+    {
+      "name": "Meraas",
+      "category": "Real Estate",
+      "price": "129",
+      "badge": "Popular",
+      "frame": "#e7ddcd",
+      "mock": { "tone": "light", "accent": "#b08968", "kind": "hero" }
+    },
+    {
+      "name": "Editr",
+      "category": "Video Editing Agency",
+      "price": "129",
+      "frame": "#f1ecf8",
+      "mock": { "tone": "light", "accent": "#c026d3", "kind": "split" }
+    },
+    {
+      "name": "Reformr",
+      "category": "Personal Trainer",
+      "price": "129",
+      "badge": "Popular",
+      "frame": "#0d0d0f",
+      "mock": { "tone": "dark", "accent": "#84cc16", "kind": "split" }
+    },
+    {
+      "name": "Monetize",
+      "category": "Online Course",
+      "price": "129",
+      "badge": "Popular",
+      "frame": "#f3eee6",
+      "mock": { "tone": "light", "accent": "#0ea5e9", "kind": "stats" }
+    },
+    {
+      "name": "Influence",
+      "category": "Social Media Agency",
+      "price": "129",
+      "badge": "Best seller",
+      "frame": "#0d0d0f",
+      "mock": { "tone": "dark", "accent": "#ec4899", "kind": "hero" }
+    },
+    {
+      "name": "EverAfterLens",
+      "category": "Photography",
+      "price": "129",
+      "frame": "#efe9e2",
+      "mock": { "tone": "light", "accent": "#c9a38a", "kind": "split" }
+    },
+    {
+      "name": "Pro Shot",
+      "category": "Photography Course",
+      "price": "129",
+      "frame": "#f4f4f5",
+      "mock": { "tone": "light", "accent": "#2563eb", "kind": "hero" }
+    },
+    {
+      "name": "Advertise",
+      "category": "Marketing Agency",
+      "price": "129",
+      "frame": "#ff3b30",
+      "mock": { "tone": "dark", "accent": "#ef4444", "kind": "hero" }
+    },
+    {
+      "name": "Funnelz",
+      "category": "Marketing Agency",
+      "price": "FREE",
+      "free": true,
+      "badge": "Popular",
+      "frame": "#f6e7ec",
+      "mock": { "tone": "light", "accent": "#e11d48", "kind": "stats" }
+    },
+    {
+      "name": "Agentik",
+      "category": "AI Agency",
+      "price": "FREE",
+      "free": true,
+      "frame": "#ece9fb",
+      "mock": { "tone": "light", "accent": "#6366f1", "kind": "split" }
+    },
+    {
+      "name": "Subscription",
+      "category": "Subscription Model Agency",
+      "price": "FREE",
+      "free": true,
+      "frame": "#160f2e",
+      "mock": { "tone": "dark", "accent": "#8b5cf6", "kind": "hero" }
+    },
+    {
+      "name": "Partnr",
+      "category": "Business Coach",
+      "price": "FREE",
+      "free": true,
+      "frame": "#0d0d0f",
+      "mock": { "tone": "dark", "accent": "#f59e0b", "kind": "stats" }
+    },
+    {
+      "name": "Talentify",
+      "category": "Recruitment agencies",
+      "price": "FREE",
+      "free": true,
+      "badge": "Popular",
+      "frame": "#0d1024",
+      "mock": { "tone": "dark", "accent": "#3b82f6", "kind": "split" }
+    },
+    {
+      "name": "DesignZap",
+      "category": "Agency",
+      "price": "FREE",
+      "free": true,
+      "frame": "#f4f4f5",
+      "mock": { "tone": "light", "accent": "#0f766e", "kind": "stats" }
+    },
+    {
+      "name": "Caleb.design",
+      "category": "Portfolio",
+      "price": "FREE",
+      "free": true,
+      "badge": "Popular",
+      "frame": "#0d0d0f",
+      "mock": { "tone": "dark", "accent": "#a78bfa", "kind": "split" }
+    },
+    {
+      "name": "Digitalize",
+      "category": "Online Course",
+      "price": "FREE",
+      "free": true,
+      "frame": "#f3eee6",
+      "mock": { "tone": "light", "accent": "#0ea5e9", "kind": "stats" }
+    },
+    {
+      "name": "Logofolio",
+      "category": "Branding Agency",
+      "price": "FREE",
+      "free": true,
+      "badge": "Popular",
+      "frame": "#0d0d0f",
+      "mock": { "tone": "dark", "accent": "#f59e0b", "kind": "hero" }
+    }
+  ]
+}

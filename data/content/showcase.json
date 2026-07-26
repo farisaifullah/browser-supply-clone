@@ -1,0 +1,16 @@
+{
+  "items": [
+    { "id": "s1", "variant": "insight", "height": 300 },
+    { "id": "s2", "variant": "yoga", "height": 340 },
+    { "id": "s3", "variant": "smma", "height": 280 },
+    { "id": "s4", "variant": "tech", "height": 320 },
+    { "id": "s5", "variant": "creator", "height": 300 },
+    { "id": "s6", "variant": "convert", "height": 360 },
+    { "id": "s7", "variant": "fitness", "height": 280 },
+    { "id": "s8", "variant": "saas", "height": 340 },
+    { "id": "s9", "variant": "smma", "height": 300 },
+    { "id": "s10", "variant": "insight", "height": 320 },
+    { "id": "s11", "variant": "yoga", "height": 280 },
+    { "id": "s12", "variant": "tech", "height": 340 }
+  ]
+}

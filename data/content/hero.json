@@ -1,0 +1,14 @@
+{
+  "badge": "Framer Templates",
+  "titleLines": ["No back-and-forth with", "AI. Pick, edit, publish."],
+  "primaryCta": "Pick your template",
+  "secondaryCta": "Or get matched with the perfect one",
+  "rating": {
+    "value": "4.92",
+    "avatars": [
+      "https://i.pravatar.cc/80?u=ava",
+      "https://i.pravatar.cc/80?u=leo",
+      "https://i.pravatar.cc/80?u=mia"
+    ]
+  }
+}

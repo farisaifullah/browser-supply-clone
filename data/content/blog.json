@@ -1,0 +1,97 @@
+{
+  "badge": "Blog",
+  "titleLines": ["Insights on websites that", "are actually built to convert."],
+  "posts": [
+    {
+      "title": "Squarespace vs Framer: Which Should a Business Owner Actually Pick",
+      "category": "Online Business",
+      "date": "Jun 10, 2026",
+      "cover": {
+        "kind": "versus",
+        "accent": "#c98a5e",
+        "left": "sqsp",
+        "right": "framer"
+      }
+    },
+    {
+      "title": "Webflow vs Framer: A Comparison for Business Owners (Not Designers)",
+      "category": "Online Business",
+      "date": "Jun 5, 2026",
+      "cover": {
+        "kind": "versus",
+        "accent": "#2f5bd0",
+        "left": "W",
+        "right": "framer"
+      }
+    },
+    {
+      "title": "How to Build a Website With AI (That Doesn't Look Like Everyone Else's)",
+      "category": "Web Design",
+      "date": "May 21, 2026",
+      "cover": {
+        "kind": "editor",
+        "accent": "#d98a3c",
+        "mock": { "tone": "dark", "accent": "#d98a3c", "kind": "split" }
+      }
+    },
+    {
+      "title": "How to Improve Your AEO Score (So AI Actually Recommends Your Website)",
+      "category": "Online Business",
+      "date": "May 15, 2026",
+      "cover": {
+        "kind": "editor",
+        "accent": "#3b6df0",
+        "mock": { "tone": "dark", "accent": "#3b6df0", "kind": "stats" }
+      }
+    },
+    {
+      "title": "How to Build a Professional Website in Under an Hour (No Designer, No Code)",
+      "category": "Web Design",
+      "date": "May 9, 2026",
+      "cover": {
+        "kind": "editor",
+        "accent": "#e07b2e",
+        "mock": { "tone": "dark", "accent": "#e07b2e", "kind": "hero" }
+      }
+    },
+    {
+      "title": "5 Personal Trainer Website Mistakes That Cost You Online Clients",
+      "category": "Web Design",
+      "date": "Apr 27, 2026",
+      "cover": { "kind": "collage" }
+    },
+    {
+      "title": "5 Local Service Business Websites That Stopped Looking Cheap",
+      "category": "Web Design",
+      "date": "Apr 27, 2026",
+      "cover": { "kind": "tilted" }
+    },
+    {
+      "title": "How to Easily Connect a Custom Domain to your Framer Website",
+      "category": "Framer",
+      "date": "Oct 19, 2025",
+      "cover": {
+        "kind": "editor",
+        "accent": "#2563eb",
+        "mock": { "tone": "dark", "accent": "#2563eb", "kind": "stats" }
+      }
+    },
+    {
+      "title": "4 Mistakes to Avoid When Selling Framer Templates",
+      "category": "Online Business",
+      "date": "Oct 8, 2025",
+      "cover": {
+        "kind": "label",
+        "accent": "#161616",
+        "label": "Common template mistakes",
+        "mark": true
+      }
+    },
+    {
+      "title": "How Framer Just Became a True Design Tool with Design Pages",
+      "category": "Framer",
+      "date": "Sep 25, 2025",
+      "cover": { "kind": "label", "accent": "#1d6fe0", "label": "Design Pages" }
+    }
+  ]
+}
